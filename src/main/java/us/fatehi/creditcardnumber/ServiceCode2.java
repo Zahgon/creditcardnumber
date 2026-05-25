@@ -7,46 +7,52 @@
  */
 package us.fatehi.creditcardnumber;
 
-/** Service code, position 2 values. */
+/**
+ * Service code, position 2 values.
+ */
 public enum ServiceCode2 implements ServiceCodeType {
-  unknown(-1, "Unknown"),
-  v_0(0, "Normal"),
-  v_2(2, "By issuer"),
-  v_4(4, "By issuer unless explicit bilateral agreeement applies"),
-  ;
 
-  private final int value;
-  private final String authorizationProcessing;
+    unknown(-1, "Unknown"), v_0(0, "Normal"), v_2(2, "By issuer"), v_4(4, "By issuer unless explicit bilateral agreeement applies");
 
-  ServiceCode2(final int value, final String authorizationProcessing) {
-    this.value = value;
-    this.authorizationProcessing = authorizationProcessing;
-  }
+    private final int value;
 
-  /**
-   * Gets the authorization processing rules.
-   *
-   * @return Authorization processing rules.
-   */
-  public String getAuthorizationProcessing() {
-    return authorizationProcessing;
-  }
+    private final String authorizationProcessing;
 
-  /** See ServiceCodeType#getDescription() */
-  @Override
-  public String getDescription() {
-    return "Authorization Processing: %s.".formatted(authorizationProcessing);
-  }
+    ServiceCode2(final int value, final String authorizationProcessing) {
+        this.value = value;
+        this.authorizationProcessing = authorizationProcessing;
+    }
 
-  /** See ServiceCodeType#getValue() */
-  @Override
-  public int getValue() {
-    return value;
-  }
+    /**
+     * Gets the authorization processing rules.
+     *
+     * @return Authorization processing rules.
+     */
+    public String getAuthorizationProcessing() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /** See Object#toString() */
-  @Override
-  public String toString() {
-    return "%d - %s".formatted(value, getDescription());
-  }
+    /**
+     * See ServiceCodeType#getDescription()
+     */
+    @Override
+    public String getDescription() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    /**
+     * See ServiceCodeType#getValue()
+     */
+    @Override
+    public int getValue() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    /**
+     * See Object#toString()
+     */
+    @Override
+    public String toString() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

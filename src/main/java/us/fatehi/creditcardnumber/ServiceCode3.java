@@ -7,63 +7,72 @@
  */
 package us.fatehi.creditcardnumber;
 
-/** Service code, position 3 values. */
+/**
+ * Service code, position 3 values.
+ */
 public enum ServiceCode3 implements ServiceCodeType {
-  unknown(-1, "Unknown", ""),
-  v_0(0, "No restrictions", "PIN required"),
-  v_1(1, "No restrictions", "None"),
-  v_2(2, "Goods and services only", "None"),
-  v_3(3, "ATM only", "PIN required"),
-  v_4(4, "Cash only", "None"),
-  v_5(5, "Goods and services only", "PIN required"),
-  v_6(6, "No restrictions", "Prompt for PIN if PED present"),
-  v_7(7, "Goods and services only", "Prompt for PIN if PED present"),
-  ;
 
-  private final int value;
-  private final String allowedServices;
-  private final String pinRequirements;
+    unknown(-1, "Unknown", ""),
+    v_0(0, "No restrictions", "PIN required"),
+    v_1(1, "No restrictions", "None"),
+    v_2(2, "Goods and services only", "None"),
+    v_3(3, "ATM only", "PIN required"),
+    v_4(4, "Cash only", "None"),
+    v_5(5, "Goods and services only", "PIN required"),
+    v_6(6, "No restrictions", "Prompt for PIN if PED present"),
+    v_7(7, "Goods and services only", "Prompt for PIN if PED present");
 
-  ServiceCode3(final int value, final String allowedServices, final String pinRequirements) {
-    this.value = value;
-    this.allowedServices = allowedServices;
-    this.pinRequirements = pinRequirements;
-  }
+    private final int value;
 
-  /**
-   * Gets the allowed services.
-   *
-   * @return Allowed services.
-   */
-  public String getAllowedServices() {
-    return allowedServices;
-  }
+    private final String allowedServices;
 
-  /** See ServiceCodeType#getDescription() */
-  @Override
-  public String getDescription() {
-    return "Allowed Services: %s. PIN Requirements: %s."
-        .formatted(allowedServices, pinRequirements);
-  }
+    private final String pinRequirements;
 
-  /**
-   * Gets the the PIN requirements.
-   *
-   * @return PIN requirements.
-   */
-  public String getPinRequirements() {
-    return pinRequirements;
-  }
+    ServiceCode3(final int value, final String allowedServices, final String pinRequirements) {
+        this.value = value;
+        this.allowedServices = allowedServices;
+        this.pinRequirements = pinRequirements;
+    }
 
-  /** See ServiceCodeType#getValue() */
-  @Override
-  public int getValue() {
-    return value;
-  }
+    /**
+     * Gets the allowed services.
+     *
+     * @return Allowed services.
+     */
+    public String getAllowedServices() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /** See Object#toString() */
-  @Override
-  public String toString() {
-    return "%d - %s".formatted(value, getDescription());
-  }
+    /**
+     * See ServiceCodeType#getDescription()
+     */
+    @Override
+    public String getDescription() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    /**
+     * Gets the the PIN requirements.
+     *
+     * @return PIN requirements.
+     */
+    public String getPinRequirements() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    /**
+     * See ServiceCodeType#getValue()
+     */
+    @Override
+    public int getValue() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    /**
+     * See Object#toString()
+     */
+    @Override
+    public String toString() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

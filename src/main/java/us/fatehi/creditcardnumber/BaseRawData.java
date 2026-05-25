@@ -9,27 +9,33 @@ package us.fatehi.creditcardnumber;
 
 public abstract class BaseRawData implements RawData {
 
-  private final DisposableStringData rawData;
+    private final DisposableStringData rawData;
 
-  protected BaseRawData(final String rawData) {
-    this.rawData = new DisposableStringData(rawData);
-  }
+    protected BaseRawData(final String rawData) {
+        this.rawData = new DisposableStringData(rawData);
+    }
 
-  /** {@inheritDoc} */
-  @Override
-  public void disposeRawData() {
-    rawData.disposeData();
-  }
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    public void disposeRawData() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /** {@inheritDoc} */
-  @Override
-  public String getRawData() {
-    return rawData.getData();
-  }
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    public String getRawData() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  /** {@inheritDoc} */
-  @Override
-  public boolean hasRawData() {
-    return rawData.hasData();
-  }
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    public boolean hasRawData() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

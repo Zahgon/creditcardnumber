@@ -11,105 +11,104 @@ import java.io.Serial;
 
 final class AccountNumberLastFour implements AccountNumber {
 
-  @Serial private static final long serialVersionUID = -7012531091389412459L;
+    @Serial
+    private static final long serialVersionUID = -7012531091389412459L;
 
-  private final AccountNumber panSecure;
-  private final String last4;
+    private final AccountNumber panSecure;
 
-  AccountNumberLastFour(final String rawAccountNumber) {
+    private final String last4;
 
-    // Make sure that the data between the last 4 and secure card information is consistent, so have
-    // only one constructor that takes the whole card number.
-    final AccountNumber accountNumberComplete = new AccountNumberComplete(rawAccountNumber);
+    AccountNumberLastFour(final String rawAccountNumber) {
+        // Make sure that the data between the last 4 and secure card information is consistent, so have
+        // only one constructor that takes the whole card number.
+        final AccountNumber accountNumberComplete = new AccountNumberComplete(rawAccountNumber);
+        last4 = accountNumberComplete.getLastFourDigits();
+        panSecure = accountNumberComplete.toSecureAccountNumber();
+        accountNumberComplete.disposeRawData();
+    }
 
-    last4 = accountNumberComplete.getLastFourDigits();
-    panSecure = accountNumberComplete.toSecureAccountNumber();
+    @Override
+    public void dispose() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-    accountNumberComplete.disposeRawData();
-  }
+    @Override
+    public void disposeRawData() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public void dispose() {
-    // No-op
-  }
+    @Override
+    public boolean exceedsMaximumLength() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public void disposeRawData() {
-    // No-op
-  }
+    @Override
+    public String getAccountNumber() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public boolean exceedsMaximumLength() {
-    return panSecure.exceedsMaximumLength();
-  }
+    @Override
+    public int getAccountNumberLength() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public String getAccountNumber() {
-    return null;
-  }
+    @Override
+    public CardBrand getCardBrand() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public int getAccountNumberLength() {
-    return panSecure.getAccountNumberLength();
-  }
+    @Override
+    public String getIssuerIdentificationNumber() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public CardBrand getCardBrand() {
-    return panSecure.getCardBrand();
-  }
+    @Override
+    public String getLastFourDigits() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public String getIssuerIdentificationNumber() {
-    return null;
-  }
+    @Override
+    public MajorIndustryIdentifier getMajorIndustryIdentifier() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public String getLastFourDigits() {
-    return last4;
-  }
+    @Override
+    public String getRawData() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public MajorIndustryIdentifier getMajorIndustryIdentifier() {
-    return panSecure.getMajorIndustryIdentifier();
-  }
+    @Override
+    public boolean hasAccountNumber() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public String getRawData() {
-    return null;
-  }
+    @Override
+    public boolean hasRawData() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public boolean hasAccountNumber() {
-    return false;
-  }
+    @Override
+    public boolean isLengthValid() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public boolean hasRawData() {
-    return false;
-  }
+    @Override
+    public boolean isPrimaryAccountNumberValid() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public boolean isLengthValid() {
-    return panSecure.isLengthValid();
-  }
+    @Override
+    public boolean passesLuhnCheck() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public boolean isPrimaryAccountNumberValid() {
-    return panSecure.isPrimaryAccountNumberValid();
-  }
+    @Override
+    public AccountNumber toSecureAccountNumber() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public boolean passesLuhnCheck() {
-    return panSecure.passesLuhnCheck();
-  }
-
-  @Override
-  public AccountNumber toSecureAccountNumber() {
-    return panSecure;
-  }
-
-  @Override
-  public String toString() {
-    return "%s-%s".formatted(getCardBrand(), last4);
-  }
+    @Override
+    public String toString() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

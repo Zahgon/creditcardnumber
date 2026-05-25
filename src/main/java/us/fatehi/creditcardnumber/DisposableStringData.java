@@ -11,104 +11,88 @@ import java.util.Arrays;
 
 public final class DisposableStringData implements CharSequence {
 
-  private final char[] data;
+    private final char[] data;
 
-  public DisposableStringData(final String data) {
-    if (data != null) {
-      this.data = data.toCharArray();
-    } else {
-      this.data = new char[0];
+    public DisposableStringData(final String data) {
+        if (data != null) {
+            this.data = data.toCharArray();
+        } else {
+            this.data = new char[0];
+        }
     }
-  }
 
-  /** {@inheritDoc} */
-  @Override
-  public char charAt(final int i) {
-    if (i < 0 || i >= length()) {
-      throw new ArrayIndexOutOfBoundsException(i);
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    public char charAt(final int i) {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-    return data[i];
-  }
 
-  /**
-   * Wipes the data from memory. Following recommendations from the <a href=
-   * "http://docs.oracle.com/javase/6/docs/technotes/guides/security/crypto/CryptoSpec.html#PBEEx">Java
-   * Cryptography Architecture (JCA) Reference Guide</a> Also wipes raw data.
-   */
-  public void disposeData() {
-    Arrays.fill(data, (char) 0);
-  }
-
-  /** {@inheritDoc} */
-  @Override
-  public boolean equals(final Object obj) {
-    if (this == obj) {
-      return true;
+    /**
+     * Wipes the data from memory. Following recommendations from the <a href=
+     * "http://docs.oracle.com/javase/6/docs/technotes/guides/security/crypto/CryptoSpec.html#PBEEx">Java
+     * Cryptography Architecture (JCA) Reference Guide</a> Also wipes raw data.
+     */
+    public void disposeData() {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-    if (obj == null) {
-      return false;
+
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    public boolean equals(final Object obj) {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-    if (getClass() != obj.getClass()) {
-      return false;
+
+    /**
+     * Gets data if available, or returns null.
+     *
+     * @return Data if available, or null
+     */
+    public String getData() {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-    final DisposableStringData other = (DisposableStringData) obj;
-    return Arrays.equals(data, other.data);
-  }
 
-  /**
-   * Gets data if available, or returns null.
-   *
-   * @return Data if available, or null
-   */
-  public String getData() {
-    if (hasData()) {
-      return new String(data);
-    } else {
-      return null;
+    /**
+     * Checks whether data is available.
+     *
+     * @return Whether data is available
+     */
+    public boolean hasData() {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-  }
 
-  /**
-   * Checks whether data is available.
-   *
-   * @return Whether data is available
-   */
-  public boolean hasData() {
-    return data.length > 0 && !Arrays.equals(new char[data.length], data);
-  }
-
-  /** {@inheritDoc} */
-  @Override
-  public int hashCode() {
-    final int prime = 31;
-    int result = 1;
-    result = prime * result + Arrays.hashCode(data);
-    return result;
-  }
-
-  /** {@inheritDoc} */
-  @Override
-  public int length() {
-    if (hasData()) {
-      return data.length;
-    } else {
-      return 0;
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    public int hashCode() {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-  }
 
-  /** {@inheritDoc} */
-  @Override
-  public CharSequence subSequence(final int start, final int end) {
-    return toString().subSequence(start, end);
-  }
-
-  /** {@inheritDoc} */
-  @Override
-  public String toString() {
-    if (hasData()) {
-      return new String(data);
-    } else {
-      return "";
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    public int length() {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-  }
+
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    public CharSequence subSequence(final int start, final int end) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    public String toString() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

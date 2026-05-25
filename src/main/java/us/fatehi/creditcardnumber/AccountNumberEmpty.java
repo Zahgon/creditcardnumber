@@ -4,90 +4,91 @@ import java.io.Serial;
 
 final class AccountNumberEmpty implements AccountNumber {
 
-  @Serial private static final long serialVersionUID = 3873941867937638049L;
+    @Serial
+    private static final long serialVersionUID = 3873941867937638049L;
 
-  @Override
-  public void dispose() {
-    // No-op
-  }
+    @Override
+    public void dispose() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public void disposeRawData() {
-    // No-op
-  }
+    @Override
+    public void disposeRawData() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public boolean exceedsMaximumLength() {
-    return false;
-  }
+    @Override
+    public boolean exceedsMaximumLength() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public String getAccountNumber() {
-    return null;
-  }
+    @Override
+    public String getAccountNumber() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public int getAccountNumberLength() {
-    return 0;
-  }
+    @Override
+    public int getAccountNumberLength() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public CardBrand getCardBrand() {
-    return CardBrand.Unknown;
-  }
+    @Override
+    public CardBrand getCardBrand() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public String getIssuerIdentificationNumber() {
-    return null;
-  }
+    @Override
+    public String getIssuerIdentificationNumber() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public String getLastFourDigits() {
-    return null;
-  }
+    @Override
+    public String getLastFourDigits() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public MajorIndustryIdentifier getMajorIndustryIdentifier() {
-    return MajorIndustryIdentifier.unknown;
-  }
+    @Override
+    public MajorIndustryIdentifier getMajorIndustryIdentifier() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public String getRawData() {
-    return null;
-  }
+    @Override
+    public String getRawData() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public boolean hasAccountNumber() {
-    return false;
-  }
+    @Override
+    public boolean hasAccountNumber() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public boolean hasRawData() {
-    return false;
-  }
+    @Override
+    public boolean hasRawData() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public boolean isLengthValid() {
-    return false;
-  }
+    @Override
+    public boolean isLengthValid() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public boolean isPrimaryAccountNumberValid() {
-    return false;
-  }
+    @Override
+    public boolean isPrimaryAccountNumberValid() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public boolean passesLuhnCheck() {
-    return false;
-  }
+    @Override
+    public boolean passesLuhnCheck() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public AccountNumber toSecureAccountNumber() {
-    return this;
-  }
+    @Override
+    public AccountNumber toSecureAccountNumber() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public String toString() {
-    return "";
-  }
+    @Override
+    public String toString() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

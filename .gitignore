@@ -10,3 +10,8 @@ out/
 target/
 **/launch.json
 pom.xml.versionsBackup
+
+.aider*
+logs/
+.commit0_scripts/
+.github/workflows/
